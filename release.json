@@ -1,0 +1,32 @@
+{
+  "build_id": "2026.12.10-spring-r1",
+  "ending_ui": "ending-ui/2026.12.10-spring-r1/runtime.js",
+  "content_rev": 2,
+  "main_pack": "game-2026.12.10-spring-r1.pck",
+  "sha256": {
+    "index.html": "8e042e5ef4776b2facdfca4f3b136a35ecf724eec7acdcdd65a4a8b386d34eab",
+    "game-2026.12.10-spring-r1.pck": "9c8650088da2a334f192da3598b21be008b624851c39d845da1e771531501ead",
+    "ending-ui/2026.12.10-spring-r1/assets/BodySubset.otf": "ab3338c471a8cdc35c54a1a22f4fd7809e8d0b7ee19e708a5f426ac196eab9fe",
+    "ending-ui/2026.12.10-spring-r1/assets/DisplaySubset.otf": "da7d7f3f2471814a41a7e1786c002598454b69e0a1a1be9dcbc2ab56369939cd",
+    "ending-ui/2026.12.10-spring-r1/assets/NotoSerif-OFL.txt": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+    "ending-ui/2026.12.10-spring-r1/assets/PosterBlack.otf": "42f5d14f8f8b3e8fe3cefe5969be1b94802668fa3b0b75069b3a4469b5ac6e10",
+    "ending-ui/2026.12.10-spring-r1/assets/burnout.webp": "8f132b40924749ce052651b6ab733f292cd83faae5a5c52eb6c29a846460a27a",
+    "ending-ui/2026.12.10-spring-r1/assets/collapse.webp": "d7e3ccd52da03e48c2de7fd908857e3945cb6a98c2ec709aa0443194e7776d13",
+    "ending-ui/2026.12.10-spring-r1/assets/complaint.webp": "8ebf4346431f9fd658660acea6a491c215dc7d5b6e658f6db308d61755a3cb2f",
+    "ending-ui/2026.12.10-spring-r1/assets/continue.webp": "24e061a1fd7383412c0ba0c284e2e514561b9d64df7cf6b6b61f85ed25f660e6",
+    "ending-ui/2026.12.10-spring-r1/assets/evicted.webp": "f0c62d82724391fcc115251cebfd80dfc110fc63312568aac87f39d69559e165",
+    "ending-ui/2026.12.10-spring-r1/assets/founder.webp": "1f85704789e17355341f6a321214de79f72c5a4a77c3e1b379d2bc233cd3d501",
+    "ending-ui/2026.12.10-spring-r1/assets/freedom.webp": "035c645186bbce8218e169070d2dc384ca7f723642d3975c174b4deddad624d1",
+    "ending-ui/2026.12.10-spring-r1/assets/missed.webp": "9f9892918d92f0024b4fa0c73f15098096085be369ec695bb5664ab5028c2fa6",
+    "ending-ui/2026.12.10-spring-r1/assets/pip.webp": "5b80d1cd89f364c61baff7446fd21d91fa457f95a468831a50543df921bb58ec",
+    "ending-ui/2026.12.10-spring-r1/assets/promoted.webp": "9144d84c02f8c1f3751ef7579378b8869eea22bc839da80e9309651f51e68ade",
+    "ending-ui/2026.12.10-spring-r1/assets/qr-matrix.json": "9917408b4cb236cb0a0f2b1d92c5e9fa84dc8e718421ce33967b2f6e4f4a49a8",
+    "ending-ui/2026.12.10-spring-r1/assets/quit.webp": "cef0354ab8b5c395136e1bcc0c1014470f077c4ec9a83d85c51a1767de10ba45",
+    "ending-ui/2026.12.10-spring-r1/config.json": "2ded6fde8631e9f100d369547edb167bd75b55dd3a55125b2723fb18426f3dba",
+    "ending-ui/2026.12.10-spring-r1/poster.js": "42de812e9f86c89302db3231064fd438af62c9a4dfc9c8c6fb0d93f9baacec14",
+    "ending-ui/2026.12.10-spring-r1/runtime.js": "fe4240e8cfcbf8cbabfd230d20119d7f2465ce2bcd138075bb86370b51238473",
+    "ending-ui/2026.12.10-spring-r1/style.css": "3812642c5d020475a8d38bff34181351c808dadf0baefdba5ddbdbc9929eb710",
+    "ending-ui/2026.12.10-spring-r1/template.html": "80cace23c329319414ba5f63ea40099a620fb20e53f58c01f42a4e0a7fc9c361",
+    "ending-ui/2026.12.10-spring-r1/titles.js": "4020fd6405cbcfbd7fbf7991245eeca94f503a9e361dd240ac61d02bea6df122"
+  }
+}
