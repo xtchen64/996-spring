@@ -1,0 +1,80 @@
+{
+  "assetCount": 10,
+  "audioBytes": 9430794,
+  "checks": [
+    {
+      "id": "prod-office",
+      "duration": 60.0,
+      "decodedPeakDb": -3.53,
+      "decodedRmsDb": -21.53,
+      "firstSecondRmsDb": -18.99
+    },
+    {
+      "id": "prod-evening",
+      "duration": 90.0,
+      "decodedPeakDb": -6.99,
+      "decodedRmsDb": -21.53,
+      "firstSecondRmsDb": -20.67
+    },
+    {
+      "id": "prod-commute",
+      "duration": 80.0,
+      "decodedPeakDb": -7.71,
+      "decodedRmsDb": -21.53,
+      "firstSecondRmsDb": -22.68
+    },
+    {
+      "id": "prod-opening",
+      "duration": 60.0,
+      "decodedPeakDb": -6.47,
+      "decodedRmsDb": -21.53,
+      "firstSecondRmsDb": -29.38
+    },
+    {
+      "id": "prod-sunday",
+      "duration": 90.0,
+      "decodedPeakDb": -7.01,
+      "decodedRmsDb": -21.54,
+      "firstSecondRmsDb": -29.3
+    },
+    {
+      "id": "prod-review",
+      "duration": 90.0,
+      "decodedPeakDb": -2.26,
+      "decodedRmsDb": -24.2,
+      "firstSecondRmsDb": -25.24
+    },
+    {
+      "id": "prod-ending-warm",
+      "duration": 30.0,
+      "decodedPeakDb": -7.41,
+      "decodedRmsDb": -21.54,
+      "firstSecondRmsDb": -22.67
+    },
+    {
+      "id": "prod-ending-open",
+      "duration": 30.0,
+      "decodedPeakDb": -8.68,
+      "decodedRmsDb": -21.52,
+      "firstSecondRmsDb": -22.09
+    },
+    {
+      "id": "prod-ending-sparse",
+      "duration": 30.0,
+      "decodedPeakDb": -5.97,
+      "decodedRmsDb": -21.53,
+      "firstSecondRmsDb": -26.05
+    },
+    {
+      "id": "prod-traffic",
+      "duration": 30.0,
+      "decodedPeakDb": -14.21,
+      "decodedRmsDb": -32.09,
+      "firstSecondRmsDb": -33.64
+    }
+  ],
+  "limitations": [
+    "AAC was actually decoded for validity and duration, not heard by a human.",
+    "No seamless musical join, LUFS or true-peak claim."
+  ]
+}
