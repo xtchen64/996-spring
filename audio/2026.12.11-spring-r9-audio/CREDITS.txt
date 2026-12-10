@@ -1,0 +1,62 @@
+“Lobby Time” — Kevin MacLeod. https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600054
+License: CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+Changes: Excerpted and gain adjusted; 10ms fades at both edges; AAC transcoded. Playback may crossfade.
+SourceSHA256: bc47dc1f1a0b1fe4ff631cee89ca3987b8f7b52f533d06233665d51300331beb
+ProductionSHA256: 00979c31292968d67487b33d1e18c601a7c1a24b8683b43fce9c7ad5158132f9
+
+“Earl Grey” — Purrple Cat. https://purrplecat.itch.io/happy-place
+License: CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+Changes: Excerpted and gain adjusted; 10ms fades at both edges; AAC transcoded. Playback may crossfade.
+SourceSHA256: 9fa42881544a7aa6f5d6f50a24bfaafc4212b21dfdf309eb3ca3150f854b768c
+ProductionSHA256: 8e73604ff3eab240b889058092315a1f51f02c9d1412f2af5c5a9d4e75249ca0
+
+“Chugging Along” — Purrple Cat. https://purrplecat.itch.io/night-train
+License: CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+Changes: Excerpted and gain adjusted; 10ms fades at both edges; AAC transcoded. Playback may crossfade.
+SourceSHA256: 0a5379282773b6078361de0ca74820d0bcfad37b2e49f1ba26ec0a178d5c8b29
+ProductionSHA256: dc64243f3acd85d90bf46b7185b597566eeffc5cbd5df14cb5c3441f329b11ae
+
+“Golden Hour” — Purrple Cat. https://purrplecat.itch.io/happy-place
+License: CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+Changes: Excerpted and gain adjusted; 10ms fades at both edges; AAC transcoded. Playback may crossfade.
+SourceSHA256: d72e3980732e2835a61ce19f26a431b98a888447819606691e50babe62b3333b
+ProductionSHA256: f624c3b4f899178ecfccacf55a57f4d79dd36e3a8455f01e06e1b8b9a88a4666
+
+“Strawberry Lemonade” — Purrple Cat. https://purrplecat.itch.io/happy-place
+License: CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+Changes: Excerpted and gain adjusted; 10ms fades at both edges; AAC transcoded. Playback may crossfade.
+SourceSHA256: efe549e3fdaf349ec591690178725b38395a32aad575612e1b48d310e6d7ed95
+ProductionSHA256: 35e3238842d0ad8351f59b4ebb72828b1d6ecafcabe2dd82719db284dcec82a4
+
+“A Kind Of Hope” — Scott Buckley. https://www.scottbuckley.com.au/library/a-kind-of-hope/
+License: CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+Changes: Excerpted and gain adjusted; 10ms fades at both edges; AAC transcoded. Playback may crossfade.
+SourceSHA256: d0dc554c0db9ea208b4f59e4f0c1b4446aa7ef622c7bfeffca278130a46c51f1
+ProductionSHA256: 1fef08cfb86e69af38440e0116151f8c8c6b7debef00e75edde37bc8cd80bd7f
+
+“In the Moment” — Purrple Cat. https://purrplecat.itch.io/city-nights-2
+License: CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+Changes: Excerpted and gain adjusted; 10ms fades at both edges; AAC transcoded. Playback may crossfade.
+SourceSHA256: 0d267a41dee519e2aa1b2f88ac05c064230840229e7c7ae190a40273e3757e59
+ProductionSHA256: c302db873f0b6d6ad67b840e3b01e00736efbdf6d3ab6de2e63f50ce96fa0703
+
+“Exploration” — Purrple Cat. https://purrplecat.itch.io/city-nights-2
+License: CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+Changes: Excerpted and gain adjusted; 10ms fades at both edges; AAC transcoded. Playback may crossfade.
+SourceSHA256: 0ca8ed94551b5987aeba7343e032825daa6050b25265e74a8a492c78fc71873d
+ProductionSHA256: 6d2a153b15dc341ddb820337e0ce02448023c3f49646700f0f46ed0ab66e7f72
+
+“Fragments” — Purrple Cat. https://purrplecat.itch.io/city-nights-2
+License: CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+Changes: Excerpted and gain adjusted; 10ms fades at both edges; AAC transcoded. Playback may crossfade.
+SourceSHA256: abde5839211f8d34c04306d8b4931982777d88a4bbadef46d9df61922135bf59
+ProductionSHA256: c35e7eaf319fe6850e38ee33028d94fbc9d8e402d6cffc998f73ee0bdf458963
+
+“City at Night_Ambience.wav” — YellowJacketStudios. https://freesound.org/people/YellowJacketStudios/sounds/423644/
+License: CC0-1.0: https://creativecommons.org/publicdomain/zero/1.0/
+Changes: Excerpted and gain adjusted; 10ms fades at both edges; AAC transcoded. Playback may crossfade.
+SourceSHA256: c952a2b10879f3f50ea200ec23c419d8d23c2d86e536b7f2517ea53d0175e50c
+ProductionSHA256: fdd3360a961d9ae5e1310d92e1fa4640a4fa4ad58ae8754036a48625e0e965a9
+
+
+Sound effects: Kenney (CC0), Joseph SARDIN / BigSoundBank (CC0), Breviceps / Freesound (CC0). Edits: trims, fades, EQ, layered alert. Exact per-file source/license metadata retained in manifest.json.
