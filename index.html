@@ -91,110 +91,149 @@ body {
 }
 		</style>
 		<link rel="preload" href="index.wasm" as="fetch" type="application/wasm" crossorigin="anonymous">
-<link rel="preload" href="game-2026.12.11-spring-r12.pck" as="fetch" crossorigin="anonymous">
+<link rel="preload" href="game-2026.12.11-spring-r13-rc1.pck" as="fetch" crossorigin="anonymous">
 <link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
 <link rel="apple-touch-icon" href="index.apple-touch-icon.png"/>
 
-	<script>window.SpringAnalyticsConfig={"build_id": "2026.12.11-spring-r12", "content_rev": 8, "title_rules": "identity-v4", "analytics_enabled": false};
+	<script>window.SpringAnalyticsConfig={"build_id": "2026.12.11-spring-r13-rc1", "content_rev": 8, "title_rules": "identity-v4", "analytics_enabled": true};
 // The project token is public browser configuration. Never embed a personal API key.
 const token = 'phc_mTUzhdNXkWW6kAjzzCV4XpUZ859PGvgd3dt53qrgq57L';
 const endpoint = 'https://us.i.posthog.com/i/v0/e/';
 const playerKey = 'claude.996.analytics.player';
 const pendingPrefix = 'claude.996.analytics.pending.';
-const inFlight = new Set();
+const onceKey = 'claude.996.analytics.once';
 const maxPending = 512, maxPendingBytes = 256 * 1024, maxAge = 7 * 86400000;
 const config = window.SpringAnalyticsConfig || {};
+const params = new URLSearchParams(location.search);
 const enabled = config.analytics_enabled === true;
-const qa = new URLSearchParams(location.search).has('layoutQA') || new URLSearchParams(location.search).has('cardqa');
-let player;
-let run;
+// Technical previews never enter the production project.
+const qa = ['layoutQA', 'cardqa', 'qa_preview'].some(key => params.has(key));
+const aliases = {game_started: 'run_start', game_choice: 'game_action', game_ended: 'run_end'};
+const allowed = new Set(('seed command_index branch branch_id parent_run_id source_branch restored_replay evening_model market_model finance_model day after_day phase after_phase event_id command option_index before_stats after_stats stats ending title_id title quarter rank commands status method outcome submission_id rating tags has_message message_length qa_trace qa_preview resumed started history_observed').split(' '));
+const memory = new Map();
+let player, run, opened = false, flushing = false, timer, failures = 0;
+let once = [];
+try { once = JSON.parse(localStorage.getItem(onceKey) || '[]'); if (!Array.isArray(once)) once = []; } catch {}
+const uuid = () => crypto.randomUUID();
+const validId = value => typeof value === 'string' && /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(value);
 
 function identity() {
     if (player) return player;
-    player = crypto.randomUUID();
+    player = uuid();
     try {
-        player = localStorage.getItem(playerKey) || player;
+        const saved = localStorage.getItem(playerKey);
+        if (validId(saved)) player = saved;
         localStorage.setItem(playerKey, player);
-    } catch { /* Play remains available with storage disabled. */ }
+    } catch { /* Storage-disabled browsers retain identity only for this page. */ }
     return player;
 }
-
-function envelope(event, properties, uuid, timestamp) {
-    return {api_key: token, uuid, event, timestamp: timestamp || new Date().toISOString(),
-        properties: {build_id: config.build_id || "unknown", content_rev: config.content_rev ?? null, title_rules: config.title_rules || "unknown", ...properties, distinct_id: identity(), run_id: run, $process_person_profile: false}};
+function envelope(event, fields, id = uuid(), timestamp = new Date().toISOString(), capturedRun = run) {
+    const properties = Object.fromEntries(Object.entries(fields).filter(([key]) => allowed.has(key)));
+    return {api_key: token, uuid: id, event, timestamp, distinct_id: identity(), properties: {
+        ...properties, build_id: config.build_id || 'unknown', version: config.build_id || 'unknown',
+        content_rev: config.content_rev ?? null, title_rules: config.title_rules || 'unknown',
+        distinct_id: identity(), user_id: identity(), run_id: capturedRun,
+        $process_person_profile: false, $geoip_disable: true
+    }};
 }
-
 async function send(payload, signal) {
     const response = await fetch(endpoint, {method: 'POST', headers: {'Content-Type': 'text/plain'},
-        body: JSON.stringify(payload), credentials: 'omit', signal});
+        body: JSON.stringify(payload), credentials: 'omit', referrerPolicy: 'no-referrer', signal});
     if (!response.ok) throw new Error('PostHog ingestion failed');
     const result = await response.json();
+    // Ingestion acknowledgement alone is not proof of queryable backend storage.
     if (result.status !== 1 && result.status !== 'Ok') throw new Error('PostHog did not acknowledge the event');
 }
-
-async function deliver(payload) {
-    if (inFlight.has(payload.uuid)) return;
-    inFlight.add(payload.uuid);
-    try {
-        await send(payload, AbortSignal.timeout(15000));
-        localStorage.removeItem(pendingPrefix + payload.uuid);
-    } catch { /* Retry persisted events with the same UUID after reconnect or reload. */ }
-    finally { inFlight.delete(payload.uuid); }
+function remove(id) {
+    memory.delete(id);
+    try { localStorage.removeItem(pendingPrefix + id); } catch {}
 }
-
 function pending() {
-    const items = [];
     try {
         for (const key of Object.keys(localStorage).filter(key => key.startsWith(pendingPrefix))) {
             try {
-                const raw = localStorage.getItem(key), payload = JSON.parse(raw);
-                const time = Date.parse(payload.timestamp);
-                if (!payload.uuid || !payload.event || !Number.isFinite(time) || Date.now() - time > maxAge) {
-                    localStorage.removeItem(key); continue;
-                }
-                items.push({key, payload, size: (key.length + raw.length) * 2});
+                const payload = JSON.parse(localStorage.getItem(key));
+                if (!payload || key !== pendingPrefix + payload.uuid || !validId(payload.uuid) || typeof payload.event !== 'string') throw Error('invalid');
+                if (!memory.has(payload.uuid)) memory.set(payload.uuid, payload);
             } catch { try { localStorage.removeItem(key); } catch {} }
         }
-        items.sort((a, b) => Date.parse(a.payload.timestamp) - Date.parse(b.payload.timestamp));
-        let bytes = items.reduce((sum, item) => sum + item.size, 0);
-        while (items.length > maxPending || bytes > maxPendingBytes) {
-            const item = items.shift(); bytes -= item.size; localStorage.removeItem(item.key);
-        }
-    } catch { /* Storage may be unavailable. */ }
+    } catch {}
+    let items = [...memory.values()].filter(payload => {
+        const time = Date.parse(payload.timestamp);
+        if (!Number.isFinite(time) || Date.now() - time > maxAge) { remove(payload.uuid); return false; }
+        return true;
+    }).sort((a, b) => Date.parse(a.timestamp) - Date.parse(b.timestamp));
+    let bytes = items.reduce((sum, payload) => sum + JSON.stringify(payload).length * 2, 0);
+    while (items.length > maxPending || bytes > maxPendingBytes) {
+        const item = items.shift(); bytes -= JSON.stringify(item).length * 2; remove(item.uuid);
+    }
     return items;
 }
-
 function releaseStorage() {
+    memory.clear();
     try { for (const key of Object.keys(localStorage).filter(key => key.startsWith(pendingPrefix))) localStorage.removeItem(key); } catch {}
 }
-
-function retry() {
-    if (!enabled || qa) return;
-    for (const item of pending()) void deliver(item.payload);
+function schedule() {
+    if (timer || !enabled || qa || !pending().length) return;
+    timer = setTimeout(() => { timer = null; void retry(); }, Math.min(60000, 1000 * 2 ** Math.min(failures, 6)));
 }
-
+async function retry() {
+    if (!enabled || qa || flushing || navigator.onLine === false) return;
+    flushing = true;
+    try {
+        let failed = false;
+        while (!failed && navigator.onLine !== false) {
+            const batch = pending();
+            if (!batch.length) break;
+            for (const payload of batch) {
+                try { await send(payload, AbortSignal.timeout(15000)); remove(payload.uuid); failures = 0; }
+                catch { failures += 1; failed = true; break; }
+            }
+        }
+    } finally { flushing = false; schedule(); }
+}
+function queue(event, fields, capturedRun = run) {
+    if (!enabled || qa || fields.qa_preview || !capturedRun) return;
+    const key = capturedRun + ':' + event;
+    const unique = ['run_start', 'run_end', 'game_started', 'game_ended'].includes(event);
+    if (unique && once.includes(key)) return;
+    const payload = envelope(event, fields, uuid(), new Date().toISOString(), capturedRun);
+    memory.set(payload.uuid, payload);
+    try { localStorage.setItem(pendingPrefix + payload.uuid, JSON.stringify(payload)); } catch { /* Retain memory retry without storage. */ }
+    pending();
+    if (unique) {
+        once.push(key); once = once.slice(-256);
+        try { localStorage.setItem(onceKey, JSON.stringify(once)); } catch {}
+    }
+    void retry();
+}
 window.SpringAnalytics = {
     releaseStorage,
-    resume(id) { run = id || crypto.randomUUID(); return run; },
-    record(event, fields) {
-        if (!enabled || qa) return;
-        const properties = JSON.parse(fields);
-        if (properties.qa_preview) return;
-        const payload = envelope(event, properties, crypto.randomUUID());
-        pending();
-        try { localStorage.setItem(pendingPrefix + payload.uuid, JSON.stringify(payload)); }
-        catch { /* Free analytics space first; the game save always takes priority. */ releaseStorage(); }
-        pending();
-        void deliver(payload);
+    currentRun() { return run; },
+    resume(id) {
+        run = validId(id) ? id : uuid();
+        if (!opened) { opened = true; queue('game_open', {resumed: validId(id)}); }
+        return run;
     },
-    feedback(fields, uuid, signal, timestamp) {
-        if (!enabled || qa || fields.qa_preview) return Promise.reject(new Error('QA feedback is not sent'));
-        return send(envelope('game_feedback', fields, uuid, timestamp), signal);
+    record(event, fields = {}, capturedRun) {
+        if (!enabled || qa) return;
+        try {
+            const properties = typeof fields === 'string' ? JSON.parse(fields) : fields;
+            if (!properties || typeof properties !== 'object' || Array.isArray(properties)) return;
+            const eventRun = validId(capturedRun) ? capturedRun : run;
+            queue(event, properties, eventRun);
+            if (aliases[event]) queue(aliases[event], properties, eventRun);
+        } catch { /* Analytics must never interrupt a game command. */ }
+    },
+    feedback(fields, id, signal, timestamp) {
+        if (!enabled || qa || fields.qa_preview) return Promise.reject(new Error('Feedback unavailable'));
+        return send(envelope('game_feedback', fields, id, timestamp), signal);
     }
 };
-window.addEventListener('online', retry);
-retry();
-</script><script>window.GameEndingBridge={open(p){window.__996EndingPayload=p;window.dispatchEvent(new CustomEvent("996:ending",{detail:p}))},close(){window.dispatchEvent(new Event("996:ending-close"))}};</script><script type="module" src="ending-ui/2026.12.11-spring-r12/runtime.js"></script><script>window.GameAudioCredits="audio/2026.12.11-spring-r12/CREDITS.txt";</script><script src="audio/2026.12.11-spring-r12/engine.js"></script><script src="audio/2026.12.11-spring-r12/alert.js"></script><script data-manifest="audio/2026.12.11-spring-r12/manifest.json" src="audio/2026.12.11-spring-r12/controller.js"></script></head>
+window.addEventListener('online', () => { failures = 0; void retry(); });
+window.addEventListener('pageshow', () => { void retry(); });
+if (!enabled) releaseStorage(); else if (!qa) void retry();
+</script><script>window.GameEndingBridge={open(p){window.__996EndingPayload=p;window.dispatchEvent(new CustomEvent("996:ending",{detail:p}))},close(){window.dispatchEvent(new Event("996:ending-close"))}};</script><script type="module" src="ending-ui/2026.12.11-spring-r13-rc1/runtime.js"></script><script>window.GameAudioCredits="audio/2026.12.11-spring-r13-rc1/CREDITS.txt";</script><script src="audio/2026.12.11-spring-r13-rc1/engine.js"></script><script src="audio/2026.12.11-spring-r13-rc1/alert.js"></script><script data-manifest="audio/2026.12.11-spring-r13-rc1/manifest.json" src="audio/2026.12.11-spring-r13-rc1/controller.js"></script></head>
 	<body>
 		<canvas id="canvas">
 			Your browser does not support the canvas tag.
@@ -213,7 +252,7 @@ retry();
 
 		<script src="index.js"></script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","mainPack":"game-2026.12.11-spring-r12.pck","experimentalVK":false,"fileSizes":{"game-2026.12.11-spring-r12.pck":8461724,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","mainPack":"game-2026.12.11-spring-r13-rc1.pck","experimentalVK":false,"fileSizes":{"game-2026.12.11-spring-r13-rc1.pck":10309820,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 
