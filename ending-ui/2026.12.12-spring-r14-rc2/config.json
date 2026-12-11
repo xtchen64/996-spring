@@ -1,0 +1,8 @@
+{
+  "feedback_endpoint": "https://formspree.io/f/xqpbegkd",
+  "build_id": "2026.12.12-spring-r14-rc2",
+  "content_rev": 9,
+  "title_rules": "identity-v4",
+  "analytics_enabled": true,
+  "feedback_provider": "formspree"
+}
