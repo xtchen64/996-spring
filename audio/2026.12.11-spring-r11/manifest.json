@@ -1,0 +1,468 @@
+{
+  "version": 2,
+  "assets": [
+    {
+      "id": "prod-traffic",
+      "label": "City at Night_Ambience.wav",
+      "title": "City at Night_Ambience.wav",
+      "kind": "ambience",
+      "theme": "commute",
+      "path": "assets/prod-traffic.m4a",
+      "duration": 30,
+      "bpm": null,
+      "streaming": true,
+      "bus": "ambience",
+      "loopStart": 0,
+      "loopEnd": 30,
+      "loopReady": false,
+      "crossfadeSeconds": 2,
+      "source": "https://freesound.org/people/YellowJacketStudios/sounds/423644/",
+      "author": "YellowJacketStudios",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceSha256": "c952a2b10879f3f50ea200ec23c419d8d23c2d86e536b7f2517ea53d0175e50c",
+      "sourceFile": "home-recording.mp3",
+      "sourceStart": 18,
+      "sourceEnd": 48,
+      "derivedFrom": "Authorized existing real field-recording preview",
+      "method": "Real city traffic field recording excerpt, volume adjusted, 10ms edge fades, AAC encoded. No train/subway recording claim.",
+      "changes": "Excerpted and gain adjusted; 10ms fades at both edges; AAC transcoded. Playback may crossfade.",
+      "peakDb": -14.48,
+      "rmsDb": -32.04,
+      "gainDb": 8.02,
+      "fadeInSeconds": 0.01,
+      "fadeOutSeconds": 0.01,
+      "bytes": 375072,
+      "sha256": "fdd3360a961d9ae5e1310d92e1fa4640a4fa4ad58ae8754036a48625e0e965a9"
+    },
+    {
+      "id": "click_a",
+      "label": "鼠标轻按",
+      "category": "click",
+      "candidate": "A",
+      "path": "assets/click_a.wav",
+      "duration": 0.0565,
+      "source": "https://kenney.nl/assets/ui-audio",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "method": "Edited licensed Foley library assets / recordings: trim, DC removal, gentle low-pass, fades, level matching. Mouse-click library cue; suited to frequent taps.",
+      "peakDb": -17.0,
+      "rmsDb": -38.28,
+      "sourceFiles": [
+        "ui/Audio/mouseclick1.wav (decoded from original OGG)"
+      ],
+      "recommended": true,
+      "fileSize": 5464,
+      "kind": "sfx"
+    },
+    {
+      "id": "confirm_a",
+      "label": "选择落桌",
+      "category": "confirm",
+      "candidate": "A",
+      "path": "assets/confirm_a.wav",
+      "duration": 0.1593,
+      "source": "https://kenney.nl/assets/impact-sounds",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "method": "Edited licensed Foley library assets / recordings: trim, DC removal, gentle low-pass, fades, level matching. Neutral dry wood contact, no success melody.",
+      "peakDb": -16.0,
+      "rmsDb": -34.83,
+      "sourceFiles": [
+        "impact/Audio/impactWood_light_000.wav (decoded from original OGG)"
+      ],
+      "recommended": true,
+      "fileSize": 15340,
+      "kind": "sfx"
+    },
+    {
+      "id": "back_a",
+      "label": "松开鼠标",
+      "category": "back",
+      "candidate": "A",
+      "path": "assets/back_a.wav",
+      "duration": 0.0661,
+      "source": "https://kenney.nl/assets/ui-audio",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "method": "Edited licensed Foley library assets / recordings: trim, DC removal, gentle low-pass, fades, level matching. ",
+      "peakDb": -18.0,
+      "rmsDb": -39.21,
+      "sourceFiles": [
+        "ui/Audio/mouserelease1.wav (decoded from original OGG)"
+      ],
+      "recommended": true,
+      "fileSize": 6392,
+      "kind": "sfx"
+    },
+    {
+      "id": "panel_a",
+      "label": "薄纸展开",
+      "category": "panel",
+      "candidate": "A",
+      "path": "assets/panel_a.wav",
+      "duration": 1.0001,
+      "source": "https://bigsoundbank.com/pages-that-turn-9-s2216.html",
+      "author": "Joseph SARDIN / BigSoundBank",
+      "license": "CC0-1.0",
+      "method": "Edited licensed Foley library assets / recordings: trim, DC removal, gentle low-pass, fades, level matching. ",
+      "peakDb": -18.0,
+      "rmsDb": -46.05,
+      "sourceFiles": [
+        "paper9.wav original"
+      ],
+      "recommended": true,
+      "fileSize": 96058,
+      "kind": "sfx"
+    },
+    {
+      "id": "arrange_a",
+      "label": "卡片归位",
+      "category": "arrange",
+      "candidate": "A",
+      "path": "assets/arrange_a.wav",
+      "duration": 0.3007,
+      "source": "https://kenney.nl/assets/rpg-audio",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "method": "Edited licensed Foley library assets / recordings: trim, DC removal, gentle low-pass, fades, level matching. ",
+      "peakDb": -17.0,
+      "rmsDb": -35.0,
+      "sourceFiles": [
+        "rpg/Audio/bookPlace2.wav (decoded from original OGG)"
+      ],
+      "recommended": true,
+      "fileSize": 28910,
+      "kind": "sfx"
+    },
+    {
+      "id": "remove_a",
+      "label": "布面收起",
+      "category": "remove",
+      "candidate": "A",
+      "path": "assets/remove_a.wav",
+      "duration": 0.601,
+      "source": "https://kenney.nl/assets/rpg-audio",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "method": "Edited licensed Foley library assets / recordings: trim, DC removal, gentle low-pass, fades, level matching. ",
+      "peakDb": -19.0,
+      "rmsDb": -40.64,
+      "sourceFiles": [
+        "rpg/Audio/cloth1.wav (decoded from original OGG)"
+      ],
+      "recommended": true,
+      "fileSize": 57744,
+      "kind": "sfx"
+    },
+    {
+      "id": "diary_a",
+      "label": "打开日记",
+      "category": "diary",
+      "candidate": "A",
+      "path": "assets/diary_a.wav",
+      "duration": 1.1701,
+      "source": "https://kenney.nl/assets/rpg-audio; https://bigsoundbank.com/pages-that-turn-9-s2216.html",
+      "author": "Kenney; Joseph SARDIN / BigSoundBank",
+      "license": "CC0-1.0",
+      "method": "Edited licensed Foley library assets / recordings: trim, DC removal, gentle low-pass, fades, level matching; layered sequence. ",
+      "peakDb": -18.0,
+      "rmsDb": -45.98,
+      "sourceFiles": [
+        "rpg/Audio/bookOpen.wav (decoded from original OGG)",
+        "paper9.wav original"
+      ],
+      "recommended": true,
+      "fileSize": 112378,
+      "kind": "sfx"
+    },
+    {
+      "id": "next_day_a",
+      "label": "合本换日",
+      "category": "next_day",
+      "candidate": "A",
+      "path": "assets/next_day_a.wav",
+      "duration": 1.8914,
+      "source": "https://kenney.nl/assets/rpg-audio; https://bigsoundbank.com/pages-that-turn-5-s2212.html",
+      "author": "Kenney; Joseph SARDIN / BigSoundBank",
+      "license": "CC0-1.0",
+      "method": "Edited licensed Foley library assets / recordings: trim, DC removal, gentle low-pass, fades, level matching; layered sequence. Slow physical transition, no completion fanfare.",
+      "peakDb": -17.0,
+      "rmsDb": -45.08,
+      "sourceFiles": [
+        "rpg/Audio/bookClose.wav (decoded from original OGG)",
+        "paper5.wav original"
+      ],
+      "recommended": true,
+      "fileSize": 181620,
+      "kind": "sfx"
+    },
+    {
+      "id": "message_a",
+      "label": "桌面短震动",
+      "category": "message",
+      "candidate": "A",
+      "path": "assets/message_a.wav",
+      "duration": 0.38,
+      "source": "https://freesound.org/people/Breviceps/sounds/515295/",
+      "author": "Breviceps",
+      "license": "CC0-1.0",
+      "method": "Edited licensed Foley library assets / recordings: trim, DC removal, gentle low-pass, fades, level matching. Trimmed recorded smartphone vibration; one brief notification.",
+      "peakDb": -19.0,
+      "rmsDb": -32.88,
+      "sourceFiles": [
+        "phone.mp3 (HQ preview)"
+      ],
+      "recommended": true,
+      "fileSize": 36524,
+      "kind": "sfx"
+    },
+    {
+      "id": "warning_a",
+      "label": "桌面两次轻叩",
+      "category": "warning",
+      "candidate": "A",
+      "path": "assets/warning_a.wav",
+      "duration": 0.3293,
+      "source": "https://kenney.nl/assets/impact-sounds",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "method": "Edited licensed Foley library assets / recordings: trim, DC removal, gentle low-pass, fades, level matching; layered sequence. Dry double knock, no alarm tone.",
+      "peakDb": -17.0,
+      "rmsDb": -37.99,
+      "sourceFiles": [
+        "impact/Audio/impactWood_light_001.wav (decoded from original OGG)",
+        "impact/Audio/impactWood_light_000.wav (decoded from original OGG)"
+      ],
+      "recommended": true,
+      "fileSize": 31660,
+      "kind": "sfx"
+    },
+    {
+      "id": "payment_a",
+      "label": "账单落定",
+      "category": "payment",
+      "candidate": "A",
+      "path": "assets/payment_a.wav",
+      "duration": 1.6914,
+      "source": "https://bigsoundbank.com/pages-that-turn-5-s2212.html; https://kenney.nl/assets/impact-sounds",
+      "author": "Joseph SARDIN / BigSoundBank; Kenney",
+      "license": "CC0-1.0",
+      "method": "Edited licensed Foley library assets / recordings: trim, DC removal, gentle low-pass, fades, level matching; layered sequence. Shared restrained cue for rent, payment or salary; no coins or reward.",
+      "peakDb": -18.0,
+      "rmsDb": -45.79,
+      "sourceFiles": [
+        "paper5.wav original",
+        "impact/Audio/impactWood_light_000.wav (decoded from original OGG)"
+      ],
+      "recommended": true,
+      "fileSize": 162420,
+      "kind": "sfx"
+    },
+    {
+      "id": "payment_b",
+      "label": "账本收好",
+      "category": "payment",
+      "candidate": "B",
+      "path": "assets/payment_b.wav",
+      "duration": 0.3812,
+      "source": "https://kenney.nl/assets/rpg-audio",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "method": "Edited licensed Foley library assets / recordings: trim, DC removal, gentle low-pass, fades, level matching; layered sequence. Neutral bookkeeping alternative; no valence implied.",
+      "peakDb": -19.0,
+      "rmsDb": -40.66,
+      "sourceFiles": [
+        "rpg/Audio/bookClose.wav (decoded from original OGG)",
+        "rpg/Audio/handleSmallLeather.wav (decoded from original OGG)"
+      ],
+      "recommended": false,
+      "fileSize": 36638,
+      "kind": "sfx"
+    },
+    {
+      "id": "phone_a",
+      "label": "手机原录震动",
+      "category": "phone",
+      "candidate": "A",
+      "path": "assets/phone_a.wav",
+      "duration": 1.0372,
+      "source": "https://freesound.org/people/Breviceps/sounds/515295/",
+      "author": "Breviceps",
+      "license": "CC0-1.0",
+      "method": "Edited licensed Foley library assets / recordings: trim, DC removal, gentle low-pass, fades, level matching. Original recorded incoming-message vibration, trimmed and level matched.",
+      "peakDb": -18.0,
+      "rmsDb": -31.71,
+      "sourceFiles": [
+        "phone.mp3 (HQ preview)"
+      ],
+      "recommended": true,
+      "fileSize": 99614,
+      "kind": "sfx"
+    },
+    {
+      "id": "stamp-work",
+      "label": "等盖章 · 工作变奏",
+      "title": "Waiting for the Stamp",
+      "kind": "music",
+      "theme": "work",
+      "path": "assets/stamp-work.m4a",
+      "duration": 40.0,
+      "bpm": 96,
+      "bars": 16,
+      "beats": 64,
+      "streaming": false,
+      "bus": "music",
+      "loopStart": 0,
+      "loopEnd": 40.0,
+      "loopReady": true,
+      "source": "Original game composition; timebook-slice/music/score.py",
+      "author": "996 original soundtrack",
+      "license": "Project-owned original composition and synthesis; no third-party musical recording",
+      "sourceSha256": "8ef29f7d76b508d0936a5c5725fc56891e7671176d8806cefffa08fd205496d5",
+      "sourceScoreSha256": "b0fe62191e3d29e5478c3f48e5e8dde21bf9c7586e2dcce3c7cbe75210415a86",
+      "method": "fresh note synthesis, fixed MIDI pitches; no full-track resampling",
+      "changes": "Same melody/chord/bass MIDI events and pitches; 96 BPM tighter percussion",
+      "peakDb": -3.597834937877136,
+      "rmsDb": -18.55994752467221,
+      "bytes": 617057,
+      "sha256": "1eb6b517b43dc42e7f4fbd0cfded78ab9bd8be140800bbcdaaaeae9025ed8608"
+    },
+    {
+      "id": "stamp-home",
+      "label": "等盖章 · 居家变奏",
+      "title": "Waiting for the Stamp",
+      "kind": "music",
+      "theme": "home",
+      "path": "assets/stamp-home.m4a",
+      "duration": 56.470589569161,
+      "bpm": 68,
+      "bars": 16,
+      "beats": 64,
+      "streaming": false,
+      "bus": "music",
+      "loopStart": 0,
+      "loopEnd": 56.470589569161,
+      "loopReady": true,
+      "source": "Original game composition; timebook-slice/music/score.py",
+      "author": "996 original soundtrack",
+      "license": "Project-owned original composition and synthesis; no third-party musical recording",
+      "sourceSha256": "8ef29f7d76b508d0936a5c5725fc56891e7671176d8806cefffa08fd205496d5",
+      "sourceScoreSha256": "b0fe62191e3d29e5478c3f48e5e8dde21bf9c7586e2dcce3c7cbe75210415a86",
+      "method": "fresh note synthesis, fixed MIDI pitches; no full-track resampling",
+      "changes": "Same melody/chord/bass MIDI events and pitches; 68 BPM half-time sparse percussion, warm EQ and longer room release",
+      "peakDb": -4.199391726130247,
+      "rmsDb": -21.095108989007294,
+      "bytes": 788051,
+      "sha256": "7a388739430a004ebba34d684792776149c72c6c27127945a51f9aa35857c5d0"
+    },
+    {
+      "id": "stamp-original",
+      "label": "等盖章 · 原版",
+      "title": "Waiting for the Stamp",
+      "kind": "music",
+      "theme": "original",
+      "path": "assets/stamp-original.m4a",
+      "duration": 48.0,
+      "bpm": 80,
+      "bars": 16,
+      "beats": 64,
+      "streaming": false,
+      "bus": "music",
+      "loopStart": 0,
+      "loopEnd": 48.0,
+      "loopReady": true,
+      "source": "Original game composition; timebook-slice/music/score.py",
+      "author": "996 original soundtrack",
+      "license": "Project-owned original composition and synthesis; no third-party musical recording",
+      "sourceSha256": "8ef29f7d76b508d0936a5c5725fc56891e7671176d8806cefffa08fd205496d5",
+      "sourceScoreSha256": "b0fe62191e3d29e5478c3f48e5e8dde21bf9c7586e2dcce3c7cbe75210415a86",
+      "method": "decoded exact original OGG, no resynthesis",
+      "changes": "Original recording transcoded only",
+      "peakDb": -2.960761995775874,
+      "rmsDb": -18.613819212017006,
+      "bytes": 700299,
+      "sha256": "effef3249452e22cb258e85955cdc50e988330e54f4830172221305da28042ba"
+    }
+  ],
+  "scenes": {
+    "office": {
+      "music": "stamp-work",
+      "ambience": null
+    },
+    "work": {
+      "music": "stamp-work",
+      "ambience": null
+    },
+    "lunch": {
+      "music": "stamp-work",
+      "ambience": null
+    },
+    "alert": {
+      "music": "stamp-work",
+      "ambience": null
+    },
+    "overtime": {
+      "music": "stamp-work",
+      "ambience": null
+    },
+    "personal": {
+      "music": "stamp-home",
+      "ambience": null
+    },
+    "evening": {
+      "music": "stamp-home",
+      "ambience": null
+    },
+    "night": {
+      "music": "stamp-home",
+      "ambience": null
+    },
+    "late_night": {
+      "music": "stamp-home",
+      "ambience": null
+    },
+    "morning": {
+      "music": "stamp-original",
+      "ambience": null
+    },
+    "commute": {
+      "music": "stamp-original",
+      "ambience": "prod-traffic"
+    },
+    "opening": {
+      "music": "stamp-original",
+      "ambience": null
+    },
+    "sunday": {
+      "music": "stamp-home",
+      "ambience": null
+    },
+    "review": {
+      "music": "stamp-original",
+      "ambience": null
+    },
+    "quarter": {
+      "music": "stamp-original",
+      "ambience": null
+    }
+  },
+  "endingFamilies": {},
+  "buses": {
+    "music": {
+      "recommendedGain": 0.7,
+      "crossfadeSeconds": 2
+    },
+    "ambience": {
+      "recommendedGain": 0.48,
+      "crossfadeSeconds": 2
+    }
+  },
+  "notes": [
+    "Active BGM is the original 等盖章 plus two arrangements of the same 16-bar score; third-party music excerpts remain archived on disk, never selected.",
+    "Original OGG unchanged; work96/home68 retain exact melody/chord/bass pitches and beat events.",
+    "Decoded AudioBuffer loops, 20-second minimum arrangement dwell, next-bar phase mapping and2.4-second crossfade.",
+    "Morning/commute/review/overtime/ordinary endings inherit arrangement; serious endings fade to silence.",
+    "Loop boundary and output checks are digital; no human listening acceptance claimed."
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "originalOGGSHA256": "8ef29f7d76b508d0936a5c5725fc56891e7671176d8806cefffa08fd205496d5",
+  "sourceScoreSHA256": "b0fe62191e3d29e5478c3f48e5e8dde21bf9c7586e2dcce3c7cbe75210415a86",
+  "sourceRendererSHA256": "acb3c762dd478d679c911ac4bbd67d628f27067eabef577bdd2c9aa382a886f3",
+  "melodicSynthesisASTMatchesOriginal": true,
+  "scipyUsed": false,
+  "percussionFilter": "NumPy FFT gentle bandpass replacing unavailable SciPy only for noise drums",
+  "humanListeningAcceptance": false,
+  "tracks": {
+    "work": {
+      "bpm": 96,
+      "bars": 16,
+      "timeSignature": "4/4",
+      "melodicEventCounts": [
+        128,
+        43,
+        44
+      ],
+      "melodicEventsSHA256": "b313bd0dc4e62ac23125a2f6b6d26c74718c852cc99a7401fe37d963d9b5efd9",
+      "melodicEventsEqualOriginal": true,
+      "drumEvents": 219,
+      "renderMode": "fresh note synthesis, fixed MIDI pitches; no full-track resampling",
+      "sourcePCM": {
+        "durationSeconds": 40.0,
+        "sampleRate": 44100,
+        "channels": 2,
+        "peak": 0.66,
+        "peakDBFS": -3.6091212891626263,
+        "rms": 0.11809158906111687,
+        "rmsDBFS": -18.55562066829289,
+        "first100msRMSDBFS": -13.625051584838301,
+        "last100msRMSDBFS": -78.47783351868758,
+        "longestQuietBelowMinus60DBSeconds": 0.25,
+        "digitalClippedSamples": 0,
+        "loopBoundaryJump": 2.80855762391033e-06,
+        "stereoCorrelation": 0.9834155608254707
+      },
+      "decodedAAC": {
+        "durationSeconds": 40.0,
+        "sampleRate": 44100,
+        "channels": 2,
+        "peak": 0.660858154296875,
+        "peakDBFS": -3.597834937877136,
+        "rms": 0.11803277665159165,
+        "rmsDBFS": -18.55994752467221,
+        "first100msRMSDBFS": -13.60905502303191,
+        "last100msRMSDBFS": -78.46846127169546,
+        "longestQuietBelowMinus60DBSeconds": 0.25,
+        "digitalClippedSamples": 0,
+        "loopBoundaryJump": 0.0,
+        "stereoCorrelation": 0.9834920455757428
+      },
+      "AACSHA256": "1eb6b517b43dc42e7f4fbd0cfded78ab9bd8be140800bbcdaaaeae9025ed8608",
+      "bytes": 617057
+    },
+    "home": {
+      "bpm": 68,
+      "bars": 16,
+      "timeSignature": "4/4",
+      "melodicEventCounts": [
+        128,
+        43,
+        44
+      ],
+      "melodicEventsSHA256": "b313bd0dc4e62ac23125a2f6b6d26c74718c852cc99a7401fe37d963d9b5efd9",
+      "melodicEventsEqualOriginal": true,
+      "drumEvents": 66,
+      "renderMode": "fresh note synthesis, fixed MIDI pitches; no full-track resampling",
+      "sourcePCM": {
+        "durationSeconds": 56.470589569161,
+        "sampleRate": 44100,
+        "channels": 2,
+        "peak": 0.62,
+        "peakDBFS": -4.152166210034923,
+        "rms": 0.08819336207132547,
+        "rmsDBFS": -21.091282021690215,
+        "first100msRMSDBFS": -15.609584965783627,
+        "last100msRMSDBFS": -57.59815097787106,
+        "longestQuietBelowMinus60DBSeconds": 0.0,
+        "digitalClippedSamples": 0,
+        "loopBoundaryJump": 8.530414895418668e-06,
+        "stereoCorrelation": 0.9801621994961488
+      },
+      "decodedAAC": {
+        "durationSeconds": 56.470589569161,
+        "sampleRate": 44100,
+        "channels": 2,
+        "peak": 0.61663818359375,
+        "peakDBFS": -4.199391726130247,
+        "rms": 0.08815451299704946,
+        "rmsDBFS": -21.095108989007294,
+        "first100msRMSDBFS": -15.632764614688629,
+        "last100msRMSDBFS": -57.60438059659474,
+        "longestQuietBelowMinus60DBSeconds": 0.0,
+        "digitalClippedSamples": 0,
+        "loopBoundaryJump": 0.000396728515625,
+        "stereoCorrelation": 0.9802219493834335
+      },
+      "AACSHA256": "7a388739430a004ebba34d684792776149c72c6c27127945a51f9aa35857c5d0",
+      "bytes": 788051
+    },
+    "original": {
+      "bpm": 80,
+      "bars": 16,
+      "source": "decoded exact original OGG, no resynthesis",
+      "decodedAAC": {
+        "durationSeconds": 48.0,
+        "sampleRate": 44100,
+        "channels": 2,
+        "peak": 0.711151123046875,
+        "peakDBFS": -2.960761995775874,
+        "rms": 0.11730297843247965,
+        "rmsDBFS": -18.613819212017006,
+        "first100msRMSDBFS": -12.830223736219931,
+        "last100msRMSDBFS": -80.59440988938263,
+        "longestQuietBelowMinus60DBSeconds": 0.35000000000000003,
+        "digitalClippedSamples": 0,
+        "loopBoundaryJump": 0.005035400390625,
+        "stereoCorrelation": 0.980565025368634
+      },
+      "AACSHA256": "effef3249452e22cb258e85955cdc50e988330e54f4830172221305da28042ba",
+      "bytes": 700299
+    }
+  },
+  "originalOGGUnchanged": true
+}
