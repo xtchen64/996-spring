@@ -89,13 +89,31 @@ body {
 	text-align: center;
 	z-index: 1;
 }
-		</style>
+
+#status-loading {
+ position:absolute;left:50%;transform:translateX(-50%);
+ bottom:max(32px,5%);width:calc(100% - 48px);max-width:320px;
+ text-align:center;font-family:sans-serif;color:#b9dfd3;
+}
+#status-loading-label {font-size:15px;line-height:1.4;font-weight:600;letter-spacing:.06em;}
+#status-loading > #status-progress {
+ position:static;bottom:auto;left:auto;right:auto;width:72%;height:6px;
+ margin:18px auto 24px;border:0;border-radius:99px;
+ appearance:none;-webkit-appearance:none;accent-color:#91c8b6;
+}
+#status-loading > #status-progress::-webkit-progress-bar {background:#31515b;border-radius:99px;}
+#status-loading > #status-progress::-webkit-progress-value {background:#91c8b6;border-radius:99px;}
+#status-loading > #status-progress::-moz-progress-bar {background:#91c8b6;border-radius:99px;}
+#status-hint {font-size:13px;line-height:1.7;color:#b5cbc7;}
+#status-hint > span {display:block;}
+#status-hint .keep-phrase {white-space:nowrap;color:#e7d6a9;}
+</style>
 		<link rel="preload" href="index.wasm" as="fetch" type="application/wasm" crossorigin="anonymous">
-<link rel="preload" href="game-2026.12.12-spring-r19-rc3.pck" as="fetch" crossorigin="anonymous">
+<link rel="preload" href="game-2026.12.12-spring-r19-fast1.pck" as="fetch" crossorigin="anonymous">
 <link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
 <link rel="apple-touch-icon" href="index.apple-touch-icon.png"/>
 
-	<script>window.GameBuildId="2026.12.12-spring-r19-rc3";
+	<script>window.GameBuildId="2026.12.12-spring-r19-fast1";
 // A fresh manifest checks stale HTML; versioned game assets keep their existing cache.
 (() => {
   const current = window.GameBuildId;
@@ -121,7 +139,7 @@ body {
     if (event.persisted) location.reload();
   });
 })();
-</script><script>window.SpringAnalyticsConfig={"build_id": "2026.12.12-spring-r19-rc3", "content_rev": 14, "title_rules": "identity-v7", "analytics_enabled": true};
+</script><script>window.SpringAnalyticsConfig={"build_id": "2026.12.12-spring-r19-fast1", "content_rev": 14, "title_rules": "identity-v7", "analytics_enabled": true};
 // The project token is public browser configuration. Never embed a personal API key.
 const token = 'phc_mTUzhdNXkWW6kAjzzCV4XpUZ859PGvgd3dt53qrgq57L';
 const endpoint = 'https://us.i.posthog.com/i/v0/e/';
@@ -259,7 +277,7 @@ window.SpringAnalytics = {
 window.addEventListener('online', () => { failures = 0; void retry(); });
 window.addEventListener('pageshow', () => { void retry(); });
 if (!enabled) releaseStorage(); else if (!qa) void retry();
-</script><script>window.GameEndingBridge={warm(){window.__996EndingWarm=true;window.dispatchEvent(new Event("996:ending-warm"))},prepare(key){window.__996EndingPrepare=key;window.dispatchEvent(new CustomEvent("996:ending-prepare",{detail:key}))},open(p){window.__996EndingPayload=p;window.dispatchEvent(new CustomEvent("996:ending",{detail:p}))},close(){window.dispatchEvent(new Event("996:ending-close"))}};</script><script type="module" src="ending-ui/2026.12.12-spring-r19-rc3/runtime.js"></script><script>window.GameAudioCredits="audio/2026.12.12-spring-r19-rc3/CREDITS.txt";</script><script src="audio/2026.12.12-spring-r19-rc3/engine.js"></script><script src="audio/2026.12.12-spring-r19-rc3/alert.js"></script><script data-manifest="audio/2026.12.12-spring-r19-rc3/manifest.json" src="audio/2026.12.12-spring-r19-rc3/controller.js"></script></head>
+</script><script>window.GameEndingBridge={warm(){window.__996EndingWarm=true;window.dispatchEvent(new Event("996:ending-warm"))},prepare(key){window.__996EndingPrepare=key;window.dispatchEvent(new CustomEvent("996:ending-prepare",{detail:key}))},open(p){window.__996EndingPayload=p;window.dispatchEvent(new CustomEvent("996:ending",{detail:p}))},close(){window.dispatchEvent(new Event("996:ending-close"))}};</script><script type="module" src="ending-ui/2026.12.12-spring-r19-fast1/runtime.js"></script><script>window.GameAudioCredits="audio/2026.12.12-spring-r19-fast1/CREDITS.txt";</script><script src="audio/2026.12.12-spring-r19-fast1/engine.js"></script><script src="audio/2026.12.12-spring-r19-fast1/alert.js"></script><script data-manifest="audio/2026.12.12-spring-r19-fast1/manifest.json" src="audio/2026.12.12-spring-r19-fast1/controller.js"></script></head>
 	<body>
 		<canvas id="canvas">
 			Your browser does not support the canvas tag.
@@ -271,14 +289,13 @@ if (!enabled) releaseStorage(); else if (!qa) void retry();
 
 		<div id="status">
 			<img id="status-splash" class="show-image--true fullsize--false use-filter--true" src="index.png" alt="">
-			<progress id="status-progress"></progress>
-			<div id="status-hint" style="position:absolute;left:0;right:0;bottom:4.5%;text-align:center;color:#9ff5c9;font:14px/1.6 sans-serif;opacity:.85">正在打卡进厂…首次加载约半分钟</div>
+			<div id="status-loading"><div id="status-loading-label">正在打卡进厂…</div><progress id="status-progress"></progress><div id="status-hint"><span>首次加载需要下载资源。</span><span>网络较慢时，可能要等<span class="keep-phrase">几分钟</span>。</span><span>后续打开通常会更快。</span></div></div>
 			<div id="status-notice"></div>
 		</div>
 
 		<script src="index.js"></script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","mainPack":"game-2026.12.12-spring-r19-rc3.pck","experimentalVK":false,"fileSizes":{"game-2026.12.12-spring-r19-rc3.pck":14668104,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","mainPack":"game-2026.12.12-spring-r19-fast1.pck","experimentalVK":false,"fileSizes":{"game-2026.12.12-spring-r19-fast1.pck":13626008,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 
