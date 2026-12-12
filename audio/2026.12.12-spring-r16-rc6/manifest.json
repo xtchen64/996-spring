@@ -1,0 +1,432 @@
+{
+  "version": 3,
+  "release": "2026.12.11-spring-r12",
+  "mode": "effects-only",
+  "assets": [
+    {
+      "id": "click_a",
+      "label": "鼠标轻按",
+      "category": "click",
+      "candidate": "A",
+      "path": "assets/click_a.wav",
+      "duration": 0.0565,
+      "source": "https://kenney.nl/assets/ui-audio",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "method": "Edited licensed Foley library assets / recordings: trim, DC removal, gentle low-pass, fades, level matching. Mouse-click library cue; suited to frequent taps.",
+      "peakDb": -17.0,
+      "rmsDb": -38.28,
+      "sourceFiles": [
+        "ui/Audio/mouseclick1.wav (decoded from original OGG)"
+      ],
+      "recommended": true,
+      "fileSize": 5464,
+      "kind": "sfx",
+      "sha256": "1751c9ff60527d18c971b01a6cbcd7d6e1a9cfd1a6b1450fffcc4a363a73aead",
+      "bytes": 5464
+    },
+    {
+      "id": "confirm_a",
+      "label": "选择落桌",
+      "category": "confirm",
+      "candidate": "A",
+      "path": "assets/confirm_a.wav",
+      "duration": 0.1593,
+      "source": "https://kenney.nl/assets/impact-sounds",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "method": "Edited licensed Foley library assets / recordings: trim, DC removal, gentle low-pass, fades, level matching. Neutral dry wood contact, no success melody.",
+      "peakDb": -16.0,
+      "rmsDb": -34.83,
+      "sourceFiles": [
+        "impact/Audio/impactWood_light_000.wav (decoded from original OGG)"
+      ],
+      "recommended": true,
+      "fileSize": 15340,
+      "kind": "sfx",
+      "sha256": "8adebdde4b9ec2afad3b5adcac60ac9127301de45930602e5ff1d378b6e8c6b5",
+      "bytes": 15340
+    },
+    {
+      "id": "back_a",
+      "label": "松开鼠标",
+      "category": "back",
+      "candidate": "A",
+      "path": "assets/back_a.wav",
+      "duration": 0.0661,
+      "source": "https://kenney.nl/assets/ui-audio",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "method": "Edited licensed Foley library assets / recordings: trim, DC removal, gentle low-pass, fades, level matching. ",
+      "peakDb": -18.0,
+      "rmsDb": -39.21,
+      "sourceFiles": [
+        "ui/Audio/mouserelease1.wav (decoded from original OGG)"
+      ],
+      "recommended": true,
+      "fileSize": 6392,
+      "kind": "sfx",
+      "sha256": "33bf372fe8c707b3ad13bcdde1418deae7ef40a4e0ab2d89faa1739c8739d2ac",
+      "bytes": 6392
+    },
+    {
+      "id": "panel_a",
+      "label": "薄纸展开",
+      "category": "panel",
+      "candidate": "A",
+      "path": "assets/panel_a.wav",
+      "duration": 1.0001,
+      "source": "https://bigsoundbank.com/pages-that-turn-9-s2216.html",
+      "author": "Joseph SARDIN / BigSoundBank",
+      "license": "CC0-1.0",
+      "method": "Edited licensed Foley library assets / recordings: trim, DC removal, gentle low-pass, fades, level matching. ",
+      "peakDb": -18.0,
+      "rmsDb": -46.05,
+      "sourceFiles": [
+        "paper9.wav original"
+      ],
+      "recommended": true,
+      "fileSize": 96058,
+      "kind": "sfx",
+      "sha256": "129bfab56828039f617e4d59ec2fa4cad1327462158cde1d1135b9a2c3736278",
+      "bytes": 96058
+    },
+    {
+      "id": "arrange_a",
+      "label": "卡片归位",
+      "category": "arrange",
+      "candidate": "A",
+      "path": "assets/arrange_a.wav",
+      "duration": 0.3007,
+      "source": "https://kenney.nl/assets/rpg-audio",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "method": "Edited licensed Foley library assets / recordings: trim, DC removal, gentle low-pass, fades, level matching. ",
+      "peakDb": -17.0,
+      "rmsDb": -35.0,
+      "sourceFiles": [
+        "rpg/Audio/bookPlace2.wav (decoded from original OGG)"
+      ],
+      "recommended": true,
+      "fileSize": 28910,
+      "kind": "sfx",
+      "sha256": "780dc74cc1751166ab02ebe1b43a4aeaf32c5e25744f828629bab36b14772737",
+      "bytes": 28910
+    },
+    {
+      "id": "remove_a",
+      "label": "布面收起",
+      "category": "remove",
+      "candidate": "A",
+      "path": "assets/remove_a.wav",
+      "duration": 0.601,
+      "source": "https://kenney.nl/assets/rpg-audio",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "method": "Edited licensed Foley library assets / recordings: trim, DC removal, gentle low-pass, fades, level matching. ",
+      "peakDb": -19.0,
+      "rmsDb": -40.64,
+      "sourceFiles": [
+        "rpg/Audio/cloth1.wav (decoded from original OGG)"
+      ],
+      "recommended": true,
+      "fileSize": 57744,
+      "kind": "sfx",
+      "sha256": "dcf663938f9df210cbed53d005f994b281a451ba3e9d08d844c37d921946ed62",
+      "bytes": 57744
+    },
+    {
+      "id": "diary_a",
+      "label": "打开日记",
+      "category": "diary",
+      "candidate": "A",
+      "path": "assets/diary_a.wav",
+      "duration": 1.1701,
+      "source": "https://kenney.nl/assets/rpg-audio; https://bigsoundbank.com/pages-that-turn-9-s2216.html",
+      "author": "Kenney; Joseph SARDIN / BigSoundBank",
+      "license": "CC0-1.0",
+      "method": "Edited licensed Foley library assets / recordings: trim, DC removal, gentle low-pass, fades, level matching; layered sequence. ",
+      "peakDb": -18.0,
+      "rmsDb": -45.98,
+      "sourceFiles": [
+        "rpg/Audio/bookOpen.wav (decoded from original OGG)",
+        "paper9.wav original"
+      ],
+      "recommended": true,
+      "fileSize": 112378,
+      "kind": "sfx",
+      "sha256": "5374594182f404dd18fd85e7d47e49679122c4c9b3c2db549746b822433fd80b",
+      "bytes": 112378
+    },
+    {
+      "id": "next_day_a",
+      "label": "合本换日",
+      "category": "next_day",
+      "candidate": "A",
+      "path": "assets/next_day_a.wav",
+      "duration": 1.8914,
+      "source": "https://kenney.nl/assets/rpg-audio; https://bigsoundbank.com/pages-that-turn-5-s2212.html",
+      "author": "Kenney; Joseph SARDIN / BigSoundBank",
+      "license": "CC0-1.0",
+      "method": "Edited licensed Foley library assets / recordings: trim, DC removal, gentle low-pass, fades, level matching; layered sequence. Slow physical transition, no completion fanfare.",
+      "peakDb": -17.0,
+      "rmsDb": -45.08,
+      "sourceFiles": [
+        "rpg/Audio/bookClose.wav (decoded from original OGG)",
+        "paper5.wav original"
+      ],
+      "recommended": true,
+      "fileSize": 181620,
+      "kind": "sfx",
+      "sha256": "b85ac66502d19d36b5528aadfd375331bebda5cc46cb52dd8273fdedb99f904f",
+      "bytes": 181620
+    },
+    {
+      "id": "message_a",
+      "label": "桌面短震动",
+      "category": "message",
+      "candidate": "A",
+      "path": "assets/message_a.wav",
+      "duration": 0.38,
+      "source": "https://freesound.org/people/Breviceps/sounds/515295/",
+      "author": "Breviceps",
+      "license": "CC0-1.0",
+      "method": "Edited licensed Foley library assets / recordings: trim, DC removal, gentle low-pass, fades, level matching. Trimmed recorded smartphone vibration; one brief notification.",
+      "peakDb": -19.0,
+      "rmsDb": -32.88,
+      "sourceFiles": [
+        "phone.mp3 (HQ preview)"
+      ],
+      "recommended": true,
+      "fileSize": 36524,
+      "kind": "sfx",
+      "sha256": "a18c1bbf5abe3113f6e5901cb5f7a585586d4366cf34ec82f188e68d411a00f9",
+      "bytes": 36524
+    },
+    {
+      "id": "warning_a",
+      "label": "桌面两次轻叩",
+      "category": "warning",
+      "candidate": "A",
+      "path": "assets/warning_a.wav",
+      "duration": 0.3293,
+      "source": "https://kenney.nl/assets/impact-sounds",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "method": "Edited licensed Foley library assets / recordings: trim, DC removal, gentle low-pass, fades, level matching; layered sequence. Dry double knock, no alarm tone.",
+      "peakDb": -17.0,
+      "rmsDb": -37.99,
+      "sourceFiles": [
+        "impact/Audio/impactWood_light_001.wav (decoded from original OGG)",
+        "impact/Audio/impactWood_light_000.wav (decoded from original OGG)"
+      ],
+      "recommended": true,
+      "fileSize": 31660,
+      "kind": "sfx",
+      "sha256": "dd23c9ff6a2ab09ef793a53ee3a6c5a5665ede1427571fb81c7ad64902dfdf3a",
+      "bytes": 31660
+    },
+    {
+      "id": "payment_a",
+      "label": "账单落定",
+      "category": "payment",
+      "candidate": "A",
+      "path": "assets/payment_a.wav",
+      "duration": 1.6914,
+      "source": "https://bigsoundbank.com/pages-that-turn-5-s2212.html; https://kenney.nl/assets/impact-sounds",
+      "author": "Joseph SARDIN / BigSoundBank; Kenney",
+      "license": "CC0-1.0",
+      "method": "Edited licensed Foley library assets / recordings: trim, DC removal, gentle low-pass, fades, level matching; layered sequence. Shared restrained cue for rent, payment or salary; no coins or reward.",
+      "peakDb": -18.0,
+      "rmsDb": -45.79,
+      "sourceFiles": [
+        "paper5.wav original",
+        "impact/Audio/impactWood_light_000.wav (decoded from original OGG)"
+      ],
+      "recommended": true,
+      "fileSize": 162420,
+      "kind": "sfx",
+      "sha256": "fb06621f4624b59ee42fb8ee5984cccc80620b170788412969a3bce2b9c66e17",
+      "bytes": 162420
+    },
+    {
+      "id": "payment_b",
+      "label": "账本收好",
+      "category": "payment",
+      "candidate": "B",
+      "path": "assets/payment_b.wav",
+      "duration": 0.3812,
+      "source": "https://kenney.nl/assets/rpg-audio",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "method": "Edited licensed Foley library assets / recordings: trim, DC removal, gentle low-pass, fades, level matching; layered sequence. Neutral bookkeeping alternative; no valence implied.",
+      "peakDb": -19.0,
+      "rmsDb": -40.66,
+      "sourceFiles": [
+        "rpg/Audio/bookClose.wav (decoded from original OGG)",
+        "rpg/Audio/handleSmallLeather.wav (decoded from original OGG)"
+      ],
+      "recommended": false,
+      "fileSize": 36638,
+      "kind": "sfx",
+      "sha256": "e759d19ce32a252cef4f997dae5cf17a3337b8d8f1c3b4a2859b0d641ff25e46",
+      "bytes": 36638
+    },
+    {
+      "id": "phone_a",
+      "label": "手机原录震动",
+      "category": "phone",
+      "candidate": "A",
+      "path": "assets/phone_a.wav",
+      "duration": 1.0372,
+      "source": "https://freesound.org/people/Breviceps/sounds/515295/",
+      "author": "Breviceps",
+      "license": "CC0-1.0",
+      "method": "Edited licensed Foley library assets / recordings: trim, DC removal, gentle low-pass, fades, level matching. Original recorded incoming-message vibration, trimmed and level matched.",
+      "peakDb": -18.0,
+      "rmsDb": -31.71,
+      "sourceFiles": [
+        "phone.mp3 (HQ preview)"
+      ],
+      "recommended": true,
+      "fileSize": 99614,
+      "kind": "sfx",
+      "sha256": "c07c528b757323b85eda78bf0e8c05ca8f9f6bb6a2f5bc3f419b14edde41716a",
+      "bytes": 99614
+    },
+    {
+      "id": "r12-subway",
+      "author": "Alcappuccino",
+      "source": "https://freesound.org/people/Alcappuccino/sounds/320458/",
+      "download": "https://cdn.freesound.org/previews/320/320458_4536481-hq.mp3",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceSha256": "f24efc668f6773784b3d59e8b59ae0616fd55ce5aba0df347785abdd1b81d1ae",
+      "sourceBytes": 11453341,
+      "title": "Freesound - Inside a crowded subway (metro) in Vienna, Austria by Alcappuccino",
+      "label": "地铁车厢：轮轨与乘客底噪",
+      "kind": "ambience",
+      "theme": "subway",
+      "category": "subway",
+      "duration": 25.0,
+      "sampleRate": 44100,
+      "path": "assets/r12-subway.m4a",
+      "sourceStartSeconds": 20,
+      "peakDb": -6.855266160901997,
+      "rmsDb": -23.741732867142886,
+      "method": "真实CC0 field recording；截取25s，mono，高通55Hz、双一阶低通750Hz降低对白清晰度，1s首尾交叠，RMS与峰值增益调整；AAC编码。",
+      "recording": true,
+      "synthesized": false,
+      "loopReady": true,
+      "reviewNotes": "来源作者确认为场景实录；仅客观处理与文件验证，未作人工语言可懂度保证。背景人声已带限降低清晰度；不是近景对白素材。",
+      "sha256": "226e7576482719d1d0b156255b14a7bd535b3b320ab35909fb3a82ac73a4b612",
+      "bytes": 283323,
+      "encodedDuration": 25.0,
+      "streaming": false,
+      "loopStart": 0,
+      "loopEnd": 25.0,
+      "crossfadeSeconds": 1
+    },
+    {
+      "id": "r12-office",
+      "author": "Chelly01",
+      "source": "https://freesound.org/people/Chelly01/sounds/541117/",
+      "download": "https://cdn.freesound.org/previews/541/541117_10965611-hq.mp3",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceSha256": "d349a080c913587f74b81fa7701f0442eab360538667fc2b4eb0b3ef5d81c67d",
+      "sourceBytes": 3259632,
+      "title": "Freesound - Office ambience.wav by Chelly01",
+      "label": "办公室：同事低声交谈与纸张机械",
+      "kind": "ambience",
+      "theme": "office",
+      "category": "office",
+      "duration": 25.0,
+      "sampleRate": 48000,
+      "path": "assets/r12-office.m4a",
+      "sourceStartSeconds": 10,
+      "peakDb": -7.555683675510699,
+      "rmsDb": -27.95880017344075,
+      "method": "真实CC0 field recording；截取25s，mono，高通55Hz、双一阶低通1000Hz降低对白清晰度，1s首尾交叠，RMS与峰值增益调整；AAC编码。",
+      "recording": true,
+      "synthesized": false,
+      "loopReady": true,
+      "reviewNotes": "来源作者确认为场景实录；仅客观处理与文件验证，未作人工语言可懂度保证。背景人声已带限降低清晰度；不是近景对白素材。",
+      "sha256": "169aa9076a11c09a17cee8a6b7e137abe77af4526c3213445c9a77f362c19477",
+      "bytes": 303552,
+      "encodedDuration": 25.0,
+      "streaming": false,
+      "loopStart": 0,
+      "loopEnd": 25.0,
+      "crossfadeSeconds": 1
+    },
+    {
+      "id": "r12-computer-open",
+      "author": "lartti",
+      "source": "https://freesound.org/people/lartti/sounds/513787/",
+      "download": "https://cdn.freesound.org/previews/513/513787_1654547-hq.mp3",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceSha256": "b68e2cf373cf2fda42cad9bd7739c21d1e222f81ff4614e7ed8b27028fb5e920",
+      "sourceBytes": 130765,
+      "title": "Freesound - opening laptop and putting it on.wav by lartti",
+      "label": "电脑开盖／电源操作片段",
+      "kind": "sfx",
+      "theme": "computer_open",
+      "category": "computer_open",
+      "duration": 0.82,
+      "sampleRate": 44100,
+      "path": "assets/r12-computer-open.wav",
+      "sourceStartSeconds": 2.36,
+      "peakDb": -5.192746210115122,
+      "rmsDb": -36.59291215138926,
+      "method": "真实开盖并按电源的Zoom h1n录音；选择早段最高能量0.82s，8ms入/25ms出淡变和增益调整；无合成、无品牌开机音乐。",
+      "recording": true,
+      "synthesized": false,
+      "loopReady": false,
+      "reviewNotes": "真实物理开盖／按键录音的短片段；非品牌启动音乐。",
+      "sha256": "c47e01893d634a1393bd730d69581d24e83fd21eadf29e5c87fb77a89e43f565",
+      "bytes": 72368,
+      "encodedDuration": 0.82
+    }
+  ],
+  "nativeBgm": {
+    "resource": "res://assets/waiting-for-the-stamp.ogg",
+    "sha256": "8ef29f7d76b508d0936a5c5725fc56891e7671176d8806cefffa08fd205496d5",
+    "mode": "single continuous original OGG; native Godot AudioStreamPlayer; no JS music"
+  },
+  "scenes": {
+    "commute": {
+      "ambience": "r12-subway"
+    },
+    "office": {
+      "ambience": "r12-office"
+    },
+    "work": {
+      "ambience": "r12-office"
+    },
+    "lunch": {
+      "ambience": "r12-office"
+    },
+    "alert": {
+      "ambience": "r12-office"
+    },
+    "overtime": {
+      "ambience": "r12-office"
+    }
+  },
+  "buses": {
+    "sfx": {
+      "gain": 0.65
+    },
+    "ambience": {
+      "gain": 0.35,
+      "crossfadeSeconds": 1
+    }
+  },
+  "notes": [
+    "No JS music or ending assets are shipped in this release pack. Original native BGM never changes with scenes/endings.",
+    "Arrival computer cue is deduplicated by run/day and only triggered on actual commute to work transitions.",
+    "Source authors, licenses, exact edits and hashes are recorded per asset; no subjective listening acceptance is claimed."
+  ]
+}
