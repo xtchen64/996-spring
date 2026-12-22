@@ -1,0 +1,104 @@
+996 r12 audio credits
+BGM: original project recording 等盖章 / Waiting for the Stamp, unchanged original OGG. Native Godot playback only.
+Original OGG SHA256: 8ef29f7d76b508d0936a5c5725fc56891e7671176d8806cefffa08fd205496d5
+No work/home variants or third-party BGM excerpts are included in this active release pack.
+Effects and ambience (all CC0-1.0):
+
+鼠标轻按 — Kenney
+https://kenney.nl/assets/ui-audio
+License: CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/
+Changes: Edited licensed Foley library assets / recordings: trim, DC removal, gentle low-pass, fades, level matching. Mouse-click library cue; suited to frequent taps.
+Asset SHA256: 1751c9ff60527d18c971b01a6cbcd7d6e1a9cfd1a6b1450fffcc4a363a73aead
+
+选择落桌 — Kenney
+https://kenney.nl/assets/impact-sounds
+License: CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/
+Changes: Edited licensed Foley library assets / recordings: trim, DC removal, gentle low-pass, fades, level matching. Neutral dry wood contact, no success melody.
+Asset SHA256: 8adebdde4b9ec2afad3b5adcac60ac9127301de45930602e5ff1d378b6e8c6b5
+
+松开鼠标 — Kenney
+https://kenney.nl/assets/ui-audio
+License: CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/
+Changes: Edited licensed Foley library assets / recordings: trim, DC removal, gentle low-pass, fades, level matching.
+Asset SHA256: 33bf372fe8c707b3ad13bcdde1418deae7ef40a4e0ab2d89faa1739c8739d2ac
+
+薄纸展开 — Joseph SARDIN / BigSoundBank
+https://bigsoundbank.com/pages-that-turn-9-s2216.html
+License: CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/
+Changes: Edited licensed Foley library assets / recordings: trim, DC removal, gentle low-pass, fades, level matching.
+Asset SHA256: 129bfab56828039f617e4d59ec2fa4cad1327462158cde1d1135b9a2c3736278
+
+卡片归位 — Kenney
+https://kenney.nl/assets/rpg-audio
+License: CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/
+Changes: Edited licensed Foley library assets / recordings: trim, DC removal, gentle low-pass, fades, level matching.
+Asset SHA256: 780dc74cc1751166ab02ebe1b43a4aeaf32c5e25744f828629bab36b14772737
+
+布面收起 — Kenney
+https://kenney.nl/assets/rpg-audio
+License: CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/
+Changes: Edited licensed Foley library assets / recordings: trim, DC removal, gentle low-pass, fades, level matching.
+Asset SHA256: dcf663938f9df210cbed53d005f994b281a451ba3e9d08d844c37d921946ed62
+
+打开日记 — Kenney; Joseph SARDIN / BigSoundBank
+https://kenney.nl/assets/rpg-audio; https://bigsoundbank.com/pages-that-turn-9-s2216.html
+License: CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/
+Changes: Edited licensed Foley library assets / recordings: trim, DC removal, gentle low-pass, fades, level matching; layered sequence.
+Asset SHA256: 5374594182f404dd18fd85e7d47e49679122c4c9b3c2db549746b822433fd80b
+
+合本换日 — Kenney; Joseph SARDIN / BigSoundBank
+https://kenney.nl/assets/rpg-audio; https://bigsoundbank.com/pages-that-turn-5-s2212.html
+License: CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/
+Changes: Edited licensed Foley library assets / recordings: trim, DC removal, gentle low-pass, fades, level matching; layered sequence. Slow physical transition, no completion fanfare.
+Asset SHA256: b85ac66502d19d36b5528aadfd375331bebda5cc46cb52dd8273fdedb99f904f
+
+桌面短震动 — Breviceps
+https://freesound.org/people/Breviceps/sounds/515295/
+License: CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/
+Changes: Edited licensed Foley library assets / recordings: trim, DC removal, gentle low-pass, fades, level matching. Trimmed recorded smartphone vibration; one brief notification.
+Asset SHA256: a18c1bbf5abe3113f6e5901cb5f7a585586d4366cf34ec82f188e68d411a00f9
+
+桌面两次轻叩 — Kenney
+https://kenney.nl/assets/impact-sounds
+License: CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/
+Changes: Edited licensed Foley library assets / recordings: trim, DC removal, gentle low-pass, fades, level matching; layered sequence. Dry double knock, no alarm tone.
+Asset SHA256: dd23c9ff6a2ab09ef793a53ee3a6c5a5665ede1427571fb81c7ad64902dfdf3a
+
+账单落定 — Joseph SARDIN / BigSoundBank; Kenney
+https://bigsoundbank.com/pages-that-turn-5-s2212.html; https://kenney.nl/assets/impact-sounds
+License: CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/
+Changes: Edited licensed Foley library assets / recordings: trim, DC removal, gentle low-pass, fades, level matching; layered sequence. Shared restrained cue for rent, payment or salary; no coins or reward.
+Asset SHA256: fb06621f4624b59ee42fb8ee5984cccc80620b170788412969a3bce2b9c66e17
+
+账本收好 — Kenney
+https://kenney.nl/assets/rpg-audio
+License: CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/
+Changes: Edited licensed Foley library assets / recordings: trim, DC removal, gentle low-pass, fades, level matching; layered sequence. Neutral bookkeeping alternative; no valence implied.
+Asset SHA256: e759d19ce32a252cef4f997dae5cf17a3337b8d8f1c3b4a2859b0d641ff25e46
+
+手机原录震动 — Breviceps
+https://freesound.org/people/Breviceps/sounds/515295/
+License: CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/
+Changes: Edited licensed Foley library assets / recordings: trim, DC removal, gentle low-pass, fades, level matching. Original recorded incoming-message vibration, trimmed and level matched.
+Asset SHA256: c07c528b757323b85eda78bf0e8c05ca8f9f6bb6a2f5bc3f419b14edde41716a
+
+地铁车厢：轮轨与乘客底噪 — Alcappuccino
+https://freesound.org/people/Alcappuccino/sounds/320458/
+License: CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/
+Changes: 真实CC0 field recording；截取25s，mono，高通55Hz、双一阶低通750Hz降低对白清晰度，1s首尾交叠，RMS与峰值增益调整；AAC编码。
+Asset SHA256: 226e7576482719d1d0b156255b14a7bd535b3b320ab35909fb3a82ac73a4b612
+Source SHA256: f24efc668f6773784b3d59e8b59ae0616fd55ce5aba0df347785abdd1b81d1ae
+
+办公室：同事低声交谈与纸张机械 — Chelly01
+https://freesound.org/people/Chelly01/sounds/541117/
+License: CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/
+Changes: 真实CC0 field recording；截取25s，mono，高通55Hz、双一阶低通1000Hz降低对白清晰度，1s首尾交叠，RMS与峰值增益调整；AAC编码。
+Asset SHA256: 169aa9076a11c09a17cee8a6b7e137abe77af4526c3213445c9a77f362c19477
+Source SHA256: d349a080c913587f74b81fa7701f0442eab360538667fc2b4eb0b3ef5d81c67d
+
+电脑开盖／电源操作片段 — lartti
+https://freesound.org/people/lartti/sounds/513787/
+License: CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/
+Changes: 真实开盖并按电源的Zoom h1n录音；选择早段最高能量0.82s，8ms入/25ms出淡变和增益调整；无合成、无品牌开机音乐。
+Asset SHA256: c47e01893d634a1393bd730d69581d24e83fd21eadf29e5c87fb77a89e43f565
+Source SHA256: b68e2cf373cf2fda42cad9bd7739c21d1e222f81ff4614e7ed8b27028fb5e920
